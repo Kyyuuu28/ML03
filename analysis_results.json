@@ -1,0 +1,103 @@
+{
+  "protocol": "Full train + 40,000-row public evaluation; identical source, hyperparameters, seed, data, evaluator and 10-thread protocol; no prediction cache in either arm.",
+  "inference_modes": {
+    "A": "raw selected-feature expansion + ordinary binned tree traversal",
+    "B": "precompiled tree-node traversal + extraction of only required raw fields"
+  },
+  "A_baseline": {
+    "assignment": "ML2026-Assignment-3",
+    "evaluator_version": "2026.3.0",
+    "timestamp": "2026-12-13T23:19:50",
+    "student": {
+      "id": "",
+      "name": ""
+    },
+    "test_file": {
+      "name": "test_public.csv",
+      "md5": "66e6303d0606348a80699a1eff0b8a92",
+      "rows": 40000
+    },
+    "metrics": {
+      "auc": 0.99762,
+      "accuracy": 0.97895
+    },
+    "training_time_s": 3.001,
+    "prediction_time_s": 49.117,
+    "latency_s": 12.141,
+    "code_md5": {
+      "solution.py": "aeca6b130a61d910278c1f6cec19287a",
+      "model.py": "335673e344192b889a9ec626f4c1b4d1"
+    },
+    "code_sha256": {
+      "solution.py": "e1ec6bf3ecd9905246e0f19b1bfcf1d924942a4e8ae605f94d67ca9f3044d74e",
+      "model.py": "547a63670519626a808d510c23500c5fca67dffaa019e5871b6f9d3fea35f342"
+    },
+    "python_version": "3.11.17",
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "B_compiled": {
+    "assignment": "ML2026-Assignment-3",
+    "evaluator_version": "2026.3.0",
+    "timestamp": "2026-12-13T23:20:08",
+    "student": {
+      "id": "",
+      "name": ""
+    },
+    "test_file": {
+      "name": "test_public.csv",
+      "md5": "66e6303d0606348a80699a1eff0b8a92",
+      "rows": 40000
+    },
+    "metrics": {
+      "auc": 0.997518,
+      "accuracy": 0.978925
+    },
+    "training_time_s": 2.912,
+    "prediction_time_s": 3.382,
+    "latency_s": 3.138,
+    "code_md5": {
+      "solution.py": "aeca6b130a61d910278c1f6cec19287a",
+      "model.py": "335673e344192b889a9ec626f4c1b4d1"
+    },
+    "code_sha256": {
+      "solution.py": "e1ec6bf3ecd9905246e0f19b1bfcf1d924942a4e8ae605f94d67ca9f3044d74e",
+      "model.py": "547a63670519626a808d510c23500c5fca67dffaa019e5871b6f9d3fea35f342"
+    },
+    "python_version": "3.11.17",
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "metrics": {
+    "ROC-AUC": {
+      "A": 0.99762,
+      "B": 0.997518,
+      "delta_B_minus_A": -0.000102
+    },
+    "Accuracy": {
+      "A": 0.97895,
+      "B": 0.978925,
+      "delta_B_minus_A": -2.5e-05
+    },
+    "Training Time": {
+      "A": 3.001,
+      "B": 2.912,
+      "delta_B_minus_A": -0.089,
+      "relative_change_percent": -2.966,
+      "speedup_A_over_B": 1.0306
+    },
+    "Prediction Time": {
+      "A": 49.117,
+      "B": 3.382,
+      "delta_B_minus_A": -45.735,
+      "relative_change_percent": -93.114,
+      "speedup_A_over_B": 14.5231
+    },
+    "Latency": {
+      "A": 12.141,
+      "B": 3.138,
+      "delta_B_minus_A": -9.003,
+      "relative_change_percent": -74.154,
+      "speedup_A_over_B": 3.869
+    }
+  },
+  "auc_gate_passed_both": true
+}

@@ -1,0 +1,31 @@
+{
+  "assignment": "ML2026-Assignment-3",
+  "evaluator_version": "2026.3.0",
+  "timestamp": "2026-12-13T23:42:17",
+  "student": {
+    "id": "",
+    "name": ""
+  },
+  "test_file": {
+    "name": "test_public.csv",
+    "md5": "66e6303d0606348a80699a1eff0b8a92",
+    "rows": 40000
+  },
+  "metrics": {
+    "auc": 0.997518,
+    "accuracy": 0.978925
+  },
+  "training_time_s": 2.723,
+  "prediction_time_s": 3.665,
+  "latency_s": 3.159,
+  "code_md5": {
+    "solution.py": "aeca6b130a61d910278c1f6cec19287a",
+    "model.py": "335673e344192b889a9ec626f4c1b4d1"
+  },
+  "code_sha256": {
+    "solution.py": "e1ec6bf3ecd9905246e0f19b1bfcf1d924942a4e8ae605f94d67ca9f3044d74e",
+    "model.py": "547a63670519626a808d510c23500c5fca67dffaa019e5871b6f9d3fea35f342"
+  },
+  "python_version": "3.11.17",
+  "platform": "Windows-10-10.0.26200-SP0"
+}
